@@ -27,6 +27,18 @@ The main declarations in [PrimeGaps186.lean](PrimeGaps186.lean), in namespace
 | `infinite_two_prime_translates_admissibleTuple` | Infinitely many two-prime translates of the explicit tuple. |
 | `primeGapLiminf_le_186` | The consecutive-prime gap bound. |
 
+### Why 186?
+
+The tuple in Equation (1.3) has the smallest possible diameter for forty
+admissible shifts. [TupleDiameter.lean](TupleDiameter.lean) proves the
+lower bound under the admissibility hypothesis of `dhl_40_2`. It also
+shows exactly which prime tests force it. The eight primes up to 19
+suffice, and omitting any one allows a shorter tuple passing every other
+prime test. This lower bound concerns only the diameter of the shifts.
+
+The file is independent of the three inputs below. Check it separately
+with `lake env lean TupleDiameter.lean`.
+
 ## Assumed Deligne-type estimates
 
 For a prime $p$, write $e_p(x)=\exp(2\pi i\widetilde{x}/p)$, where
